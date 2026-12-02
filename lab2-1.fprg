@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="lab2-1"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-02 12:49:49 &#1199;.&#1093;."/>
+        <attribute name="created" value="TGVub3ZvO0RFU0tUT1AtRkZPRjhEUjsyMDI2LTExLTAyOzEyOjQ0OjAwINKvLtGFLjs1MjAx"/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtRkZPRjhEUjsyMDI2LTExLTAyOzEyOjQ5OjQ5INKvLtGFLjsxOzUzMjc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="gerelmaa" type="Integer" array="False" size=""/>
+            <declare name="solongo" type="Integer" array="False" size=""/>
+            <declare name="bayraa" type="Integer" array="False" size=""/>
+            <declare name="niit" type="Integer" array="False" size=""/>
+            <assign variable="gerelmaa" expression="13"/>
+            <assign variable="solongo" expression="gerelmaa+9"/>
+            <assign variable="bayraa" expression="(gerelmaa+solongo)*2"/>
+            <assign variable="niit" expression="solongo+gerelmaa+bayraa"/>
+            <output expression="&quot;niit=&quot; &amp; niit" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

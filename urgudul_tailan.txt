@@ -1,0 +1,21 @@
+urgudliin tailan 
+dugaar	ner	honog	barimt	angilal	dun
+108	urgudul-1	12.00	15.00	V	85085.00
+109	urgudul-2	14.00	12.00	H	122017.50
+103	urgudul-3	16.00	14.00	A	71995.00
+105	urgudul-4	13.00	18.00	B	74800.00
+108	urgudul-5	16.00	11.00	A	71995.00
+104	urgudul-6	15.00	12.00	B	93500.00
+107	urgudul-7	13.00	21.00	V	97240.00
+112	urgudul-8	14.00	8.00	H	110925.00
+113	urgudul_9	9.00	13.00	A	26180.00
+
+Bolovsruulsan: 9
+Niit dun: 753737.50
+Dundaj: 83748.61
+Hamgiin ih: 109 - 122017.50
+Hamgiin baga: 109 - 122017.50
+A angilal: 3
+B angilal: 2
+V angilal: 2
+H angilal: 2

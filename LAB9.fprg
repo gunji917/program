@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="LAB9"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-02 01:20:28 &#1199;.&#1093;."/>
+        <attribute name="created" value="TGVub3ZvO0RFU0tUT1AtRkZPRjhEUjsyMDI2LTExLTAyOzAxOjA3OjQ1INKvLtGFLjs1MjA3"/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtRkZPRjhEUjsyMDI2LTExLTAyOzAxOjIwOjI4INKvLtGFLjsxOzUzMTE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="A" type="Integer" array="True" size="8"/>
+            <declare name="x, i, too" type="Integer" array="False" size=""/>
+            <output expression="&quot;x-iin utgiig oruulna uu&quot;" newline="True"/>
+            <input variable="x"/>
+            <assign variable="too" expression="0"/>
+            <assign variable="i" expression="0"/>
+            <for variable="i" start="0" end="7" direction="inc" step="1">
+                <input variable="A[i]"/>
+                <if expression="A[i]&lt;x">
+                    <then>
+                        <assign variable="too" expression="too+1"/>
+                        <output expression="&quot;dugaar=&quot; &amp; (i+1)" newline="True"/>
+                        <output expression="&quot;utga=&quot; &amp;A[i]" newline="True"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;niit too=&quot; &amp; too" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

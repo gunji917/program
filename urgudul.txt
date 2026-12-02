@@ -1,0 +1,10 @@
+108 urgudul-1 12 15 V
+109 urgudul-2 14 12 H
+103 urgudul-3 16 14 A
+105 urgudul-4 13 18 B
+108 urgudul-5 16 11 A
+104 urgudul-6 15 12 B
+107 urgudul-7 13 21 V
+112 urgudul-8 14 8 H
+113 urgudul-9 9 13 A
+114 urgudul-10 13 4 B

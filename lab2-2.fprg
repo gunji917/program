@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="lab2-2"/>
+        <attribute name="authors" value="Lenovo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-02 12:51:49 &#1199;.&#1093;."/>
+        <attribute name="created" value="TGVub3ZvO0RFU0tUT1AtRkZPRjhEUjsyMDI2LTExLTAyOzEyOjQ5OjUyINKvLtGFLjs1MjEz"/>
+        <attribute name="edited" value="TGVub3ZvO0RFU0tUT1AtRkZPRjhEUjsyMDI2LTExLTAyOzEyOjUxOjQ5INKvLtGFLjsxOzUzMjA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c" type="Integer" array="False" size=""/>
+            <assign variable="a" expression="36"/>
+            <assign variable="b" expression="a/2"/>
+            <assign variable="c" expression="a-b"/>
+            <output expression="&quot;zuruu=&quot; &amp;c" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
